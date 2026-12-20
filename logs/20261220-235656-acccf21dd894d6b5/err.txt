@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-8lwzd6za\main.py", line 10
+    c + d =
+    ^^^^^
+SyntaxError: cannot assign to expression
+=== #2 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-cdcnkari\main.py", line 10
+    c + d =
+    ^^^^^
+SyntaxError: cannot assign to expression
+=== #3 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-31gqfveb\main.py", line 10
+    c + d =
+    ^^^^^
+SyntaxError: cannot assign to expression
+=== #4 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ipyvw61n\main.py", line 10
+    c + d =
+    ^^^^^
+SyntaxError: cannot assign to expression
+=== #5 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-tmcvn2th\main.py", line 10
+    c + d =
+    ^^^^^
+SyntaxError: cannot assign to expression

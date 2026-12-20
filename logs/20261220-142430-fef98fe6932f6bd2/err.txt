@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ptk31ujr\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-7bdot4dn\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-v3ga5ltg\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-32xr044n\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-pdnwswyd\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-jh9xsqjv\main.py", line 6, in <module>
+    a.pop(c)
+    ~~~~~^^^
+IndexError: pop index out of range

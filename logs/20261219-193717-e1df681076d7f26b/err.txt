@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-c7a3eo8v\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-30a6sbv6\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-mjb8ss2i\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ncddh8kb\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nr2yw_ip\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-1gw_qqep\main.py", line 5, in <module>
+    if ben == R:
+              ^
+NameError: name 'R' is not defined

@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-wx79xzsq\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-07bhec25\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-l6cz7757\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-hmkskj2n\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-1bpam6qp\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-vzhskd0k\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-98vwgw6h\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-722tpf7n\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ijvbcsej\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-2mim9d5y\main.py", line 4, in <module>
+    a = sorted(key = danh_sach.values())
+TypeError: sorted expected 1 argument, got 0

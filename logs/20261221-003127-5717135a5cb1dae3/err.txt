@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-5ymr0fzf\main.py", line 1
+    danh_sach = {'A'= '','B'= '','C'= '','D'= ''}
+                 ^^^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-0_sbq60q\main.py", line 1
+    danh_sach = {'A'= '','B'= '','C'= '','D'= ''}
+                 ^^^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-f3jcbfo3\main.py", line 1
+    danh_sach = {'A'= '','B'= '','C'= '','D'= ''}
+                 ^^^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-o6ma9_ng\main.py", line 1
+    danh_sach = {'A'= '','B'= '','C'= '','D'= ''}
+                 ^^^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-_d3g6u4s\main.py", line 1
+    danh_sach = {'A'= '','B'= '','C'= '','D'= ''}
+                 ^^^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?

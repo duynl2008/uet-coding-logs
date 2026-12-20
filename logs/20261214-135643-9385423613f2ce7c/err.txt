@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-x4atdxa8\main.py", line 4, in <module>
+    tong += a[i]
+            ~^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-4eohajmb\main.py", line 4, in <module>
+    tong += a[i]
+            ~^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-draeyfn3\main.py", line 4, in <module>
+    tong += a[i]
+            ~^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-fws0pe0y\main.py", line 4, in <module>
+    tong += a[i]
+            ~^^^
+TypeError: list indices must be integers or slices, not tuple

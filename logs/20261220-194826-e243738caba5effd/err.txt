@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-wuqw9wkr\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-si735bxy\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-8vzi9to9\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-wk469cho\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-iak416cy\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-q4wdwc6y\main.py", line 9
+    so_nha = (tong - 13)//26 +2 + k:
+                                   ^
+SyntaxError: invalid syntax

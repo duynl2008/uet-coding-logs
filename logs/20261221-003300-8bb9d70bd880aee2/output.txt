@@ -1,0 +1,15 @@
+=== #1 ===
+{'A': 'May', 'B': 'Troi', 'C': 'Cua', 'D': 'Em'}
+['Cua', 'Em', 'May', 'Troi']
+=== #2 ===
+{'A': 'Hoa hong', 'B': 'hoa hue', 'C': 'hoa lan', 'D': 'hoa huong duong'}
+['Hoa hong', 'hoa hue', 'hoa huong duong', 'hoa lan']
+=== #3 ===
+{'A': 'Rau den', 'B': 'rau day', 'C': 'Rau muong', 'D': '    ca rot'}
+['    ca rot', 'Rau den', 'Rau muong', 'rau day']
+=== #4 ===
+{'A': ' Thu  hai', 'B': 'Thu ba ', 'C': '  Chu   nhat', 'D': 'Thu bay'}
+['  Chu   nhat', ' Thu  hai', 'Thu ba ', 'Thu bay']
+=== #5 ===
+{'A': '1', 'B': '3', 'C': '0', 'D': '2'}
+['0', '1', '2', '3']
