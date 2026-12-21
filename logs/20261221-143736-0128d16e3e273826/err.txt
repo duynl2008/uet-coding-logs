@@ -1,0 +1,52 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-fef0yia1\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-g4b6rph0\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-gjv5xgfr\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-b16p8v_y\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #12 ===
+Process killed due to timeout
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-mcu9r2lk\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-17v7mcks\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nv5ahd7v\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-8gtnb7y3\main.py", line 21, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #24 ===
+Process killed due to timeout

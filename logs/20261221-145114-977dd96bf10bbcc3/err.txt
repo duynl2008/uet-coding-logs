@@ -1,0 +1,14 @@
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nxd00pg3\main.py", line 18, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-3c3wvtxz\main.py", line 18, in <module>
+    print(max(so_nguyen_to))
+          ~~~^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+=== #12 ===
+Process killed due to timeout

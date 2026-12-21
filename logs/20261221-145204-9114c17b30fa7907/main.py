@@ -1,0 +1,24 @@
+n = int(input())
+so_nguyen_to = []
+cac_uoc = []
+
+if n >= 2:
+  for i in range(2, n):
+    if n%i == 0:
+      cac_uoc.append(i)
+
+  for i in cac_uoc:
+    for k in range(2, i):
+      if i%k == 0:
+        break
+    else:
+      so_nguyen_to.append(i)
+
+
+  print(max(so_nguyen_to))
+else:
+  print(0)
+  
+
+      
+    

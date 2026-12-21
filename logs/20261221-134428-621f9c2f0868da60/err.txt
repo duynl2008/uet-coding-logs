@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-6sdfwod8\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-yrj567_t\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-9udsmyth\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ih59wmp8\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-3xuagqho\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-yifhgrui\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-lrs9gkje\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-tn0pgkrz\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-qyzqeem6\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-1qauuu5q\main.py", line 1, in <module>
+    print(ord(A))
+              ^
+NameError: name 'A' is not defined

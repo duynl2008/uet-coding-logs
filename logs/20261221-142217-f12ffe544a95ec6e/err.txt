@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-jpkovjr3\main.py", line 1, in <module>
+    b = a.ord()
+        ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-96v36tgo\main.py", line 1, in <module>
+    b = a.ord()
+        ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-r2y_87_w\main.py", line 1, in <module>
+    b = a.ord()
+        ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-rpbp7rhm\main.py", line 1, in <module>
+    b = a.ord()
+        ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-s9lm3e8s\main.py", line 1, in <module>
+    b = a.ord()
+        ^
+NameError: name 'a' is not defined

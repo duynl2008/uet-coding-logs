@@ -1,0 +1,52 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-jmvlpnm2\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-av_xaa6m\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-yzb3xszp\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nsu3232b\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-ai65tnmm\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nemfkfrx\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-a2hd0xt7\main.py", line 24, in <module>
+    print(cac_uoc & so_nguyen_to)
+          ~~~~~~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for &: 'list' and 'list'
+=== #8 ===
+Process killed due to timeout
+=== #9 ===
+Process killed due to timeout
+=== #10 ===
+Process killed due to timeout
+=== #11 ===
+Process killed due to timeout
+=== #12 ===
+Process killed due to timeout

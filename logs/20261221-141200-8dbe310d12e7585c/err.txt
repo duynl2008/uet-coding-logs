@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-d4ienbv7\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-33wp1k_l\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-l4vk82wd\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-uj5oj02a\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nk146mzd\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-vxzr3s5j\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-fwa7lyht\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-csup68ni\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-yb92kq3d\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-_o6x4381\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-nib3dqf3\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\FPTSHO~1\AppData\Local\Temp\py-run-qw6qk4wr\main.py", line 5, in <module>
+    n = int(input())
+            ~~~~~^^
+EOFError: EOF when reading a line
